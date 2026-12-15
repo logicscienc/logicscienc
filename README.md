@@ -8,8 +8,6 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Patrick+Hand&size=20&duration=3500&pause=1000&color=C8A2C8&center=true&vCenter=true&width=600&lines=I+build+and+ship+full+stack+web+apps;AI+features+with+RAG+and+LLM+APIs;Clean+APIs%2C+validated+data%2C+reliable+code;Always+learning+something+new" alt="Typing SVG" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-anjuusingh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjuusingh)
-[![Email](https://img.shields.io/badge/Email-anjuukumari001@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anjuukumari001@gmail.com)
 
 </div>
 
