@@ -33,11 +33,11 @@ I enjoy turning an idea into a working product, from the database and APIs to th
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **PRISM**<br>AI code review assistant | Reviews GitHub pull requests with AI and posts findings as inline comments with one-click "Apply suggestion". Uses RAG so reviews use real function signatures. | Next.js, Node.js, OpenAI, Prisma, PostgreSQL (pgvector), Zod | [Code](https://github.com/logicscienc/PRISM) · [Live](https://YOUR-PRISM-LIVE-LINK) |
-| **AI Voice Mock Interview** | Reads questions aloud, captures spoken answers, and scores each answer with AI. Saves the session and gives a full report. | Next.js, Prisma, PostgreSQL, Gemini, Web Speech API | [Code](https://github.com/logicscienc/mock-interview) · [Live](https://YOUR-MOCK-INTERVIEW-LIVE-LINK) |
-| **Interactive PDF Editor** | Drag-and-drop PDF editing and signing, with accurate field placement on desktop and mobile and SHA-256 audit trails. | React, Node.js, MongoDB | [Live](https://YOUR-PDF-EDITOR-LIVE-LINK) |
-| **Learning Management Platform** | Course publishing, learning and progress tracking with JWT, OTP, role-based access, Razorpay and Cloudinary. | MERN, Redux | [Live](https://YOUR-LMS-LIVE-LINK) |
-| **SweetlyYours** | E-commerce store with a 100+ product catalog, cart, orders, payment verification and an AI dessert assistant. | React, Node.js, MongoDB, Razorpay | [Live](https://YOUR-SWEETLYYOURS-LIVE-LINK) |
+| **PRISM**<br>AI code review assistant | Reviews GitHub pull requests with AI and posts findings as inline comments with one-click "Apply suggestion". Uses RAG so reviews use real function signatures. | Next.js, Node.js, OpenAI, Prisma, PostgreSQL (pgvector), Zod | [Code](https://github.com/logicscienc/PRISM) · [Live](https://prism-iota-sand.vercel.app/) |
+| **AI Voice Mock Interview** | Reads questions aloud, captures spoken answers, and scores each answer with AI. Saves the session and gives a full report. | Next.js, Prisma, PostgreSQL, Gemini, Web Speech API | [Code](https://github.com/logicscienc/mock-interview) · [Live](https://mock-interview-delta-six.vercel.app/) |
+| **Interactive PDF Editor** | Drag-and-drop PDF editing and signing, with accurate field placement on desktop and mobile and SHA-256 audit trails. | React, Node.js, MongoDB | [Live](https://bolo-form-smoky.vercel.app/) |
+| **Learning Management Platform** | Course publishing, learning and progress tracking with JWT, OTP, role-based access, Razorpay and Cloudinary. | MERN, Redux | [Live](https://studynotion-frontend-steel-sigma.vercel.app/) |
+| **SweetlyYours** | E-commerce store with a 100+ product catalog, cart, orders, payment verification and an AI dessert assistant. | React, Node.js, MongoDB, Razorpay | [Live](https://caramel-corner.vercel.app) |
 
 ### 🌍 Open source
 
