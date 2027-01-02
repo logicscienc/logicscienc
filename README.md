@@ -15,7 +15,7 @@
 
 ## 👩‍💻 About me
 
-I'm a Full Stack Developer (B.Tech CSE, 2025) who builds and deploys web apps with **React, Next.js, Node.js and PostgreSQL**.
+I'm a Full Stack Developer (B.Tech CSE) who builds and deploys web apps with **React, Next.js, Node.js and PostgreSQL**.
 I enjoy turning an idea into a working product, from the database and APIs to the UI, and I like adding AI features that are reliable, not just impressive in a demo.
 
 - 🤖 Built **PRISM**, an AI pull-request reviewer that uses RAG and posts inline suggestions to GitHub
